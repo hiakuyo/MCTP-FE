@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+. "$(dirname "$0")/_/husky.sh"
+
+# 这里放置你想要在 commit-msg 阶段执行的命令
+# 例如：使用 commitlint 校验提交信息
+npx --no -- commitlint --edit $1
