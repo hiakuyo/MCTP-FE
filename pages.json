@@ -1,17 +1,25 @@
 {
 	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		// 首页 iindex
 		{
-			"path": "pages/index/index",
-			"style": {
-				"navigationBarTitleText": "uni-app"
-			}
-		}
+			"path": "pages/index/index"
+		},
+		// 用户中心首页 aindex
+		{
+			"path": "pages/account/index"
+		},
 	],
 	"globalStyle": {
+		"navigationStyle": "custom",
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",
 		"navigationBarBackgroundColor": "#F8F8F8",
 		"backgroundColor": "#F8F8F8"
 	},
-	"uniIdRouter": {}
+	"uniIdRouter": {},
+	// #ifdef APP || MP-WEIXIN 
+	"tabBar": { // 移动端可选择配置个导航栏 wip
+		
+	}
+	// #endif 
 }
